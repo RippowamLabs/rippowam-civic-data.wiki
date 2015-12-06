@@ -9,6 +9,7 @@ Link List
 ## Connecticut Data
 - [State Apple Farms](http://bl.ocks.org/hydrosquall/raw/06f2086913ca8d1869cf/)
 - [State IT Project Budget](http://bl.ocks.org/hydrosquall/raw/bd3d03039152694f4404/)
+- [Chris's AJAX Example](http://socrata.illuminarellc.com/)
 
 # Data Sources
 - [Stamford Portal](https://data.ct.gov/local/stamford)
