@@ -1,6 +1,6 @@
 Welcome to the rippowam-civic-data wiki!
 
-Link LIst
+Link List
 
 # Visuals
 ## Stamford Data
